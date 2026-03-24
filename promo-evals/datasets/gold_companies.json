@@ -1,0 +1,491 @@
+[
+  {
+    "inputs": {
+      "company_name": "4imprint Group plc",
+      "known_website": "https://www.4imprint.com",
+      "known_location": "Oshkosh, WI"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "4imprint Group plc",
+        "website": "https://www.4imprint.com",
+        "company_type": "Distributor",
+        "company_subtype": "Online Distributor"
+      },
+      "scale": {
+        "annualrevenue_min": 1200000000,
+        "annualrevenue_max": 1500000000,
+        "numberofemployees_min": 1500,
+        "numberofemployees_max": 2200,
+        "year_founded": 1985,
+        "hq_city": "Oshkosh",
+        "hq_state": "WI"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "AdvancedDigitalCommerce",
+        "tech_maturity_score_min": 3,
+        "tech_maturity_score_max": 5
+      },
+      "contacts": {
+        "min_count": 3,
+        "must_include_seniority": ["C-Suite", "VP"],
+        "known_contacts": [
+          {
+            "full_name": "Kevin Lyons-Tarr",
+            "jobtitle_contains": "CEO",
+            "seniority_level": "C-Suite",
+            "email_not_null": true,
+            "phone_not_null": true
+          }
+        ]
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "Koozie Group",
+      "known_website": "https://www.kooziegroup.com",
+      "known_location": "Clearwater, FL"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "Koozie Group, LLC",
+        "website": "https://www.kooziegroup.com",
+        "company_type": "Supplier",
+        "company_subtype": "Hard Goods Supplier"
+      },
+      "scale": {
+        "annualrevenue_min": 400000000,
+        "annualrevenue_max": 700000000,
+        "numberofemployees_min": 2000,
+        "numberofemployees_max": 4000,
+        "year_founded": 1886,
+        "hq_city": "Clearwater",
+        "hq_state": "FL"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "AdvancedDigitalCommerce",
+        "tech_maturity_score_min": 3,
+        "tech_maturity_score_max": 5
+      },
+      "contacts": {
+        "min_count": 3,
+        "must_include_seniority": ["C-Suite", "VP", "Director"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "SanMar Corporation",
+      "known_website": "https://www.sanmar.com",
+      "known_location": "Issaquah, WA"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "SanMar Corporation",
+        "website": "https://www.sanmar.com",
+        "company_type": "Supplier",
+        "company_subtype": "Apparel Supplier"
+      },
+      "scale": {
+        "annualrevenue_min": 5000000000,
+        "annualrevenue_max": 8000000000,
+        "numberofemployees_min": 5000,
+        "numberofemployees_max": 8000,
+        "year_founded": 1971,
+        "hq_city": "Issaquah",
+        "hq_state": "WA"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "AdvancedDigitalCommerce",
+        "tech_maturity_score_min": 4,
+        "tech_maturity_score_max": 5
+      },
+      "contacts": {
+        "min_count": 3,
+        "must_include_seniority": ["C-Suite", "VP"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "Hit Promotional Products",
+      "known_website": "https://www.hitpromo.net",
+      "known_location": "Largo, FL"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "Hit Promotional Products, Inc.",
+        "website": "https://www.hitpromo.net",
+        "company_type": "Supplier",
+        "company_subtype": "Hard Goods Supplier"
+      },
+      "scale": {
+        "annualrevenue_min": 300000000,
+        "annualrevenue_max": 600000000,
+        "numberofemployees_min": 1500,
+        "numberofemployees_max": 3000,
+        "year_founded": 1961,
+        "hq_city": "Largo",
+        "hq_state": "FL"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "FunctionalEcommerce",
+        "tech_maturity_score_min": 2,
+        "tech_maturity_score_max": 4
+      },
+      "contacts": {
+        "min_count": 2,
+        "must_include_seniority": ["C-Suite", "Director"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "Tomax USA",
+      "known_website": "https://www.tomaxusa.com",
+      "known_location": "Salt Lake City, UT"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "Tomax USA",
+        "website": "https://www.tomaxusa.com",
+        "company_type": "Distributor",
+        "company_subtype": "Traditional Distributor"
+      },
+      "scale": {
+        "annualrevenue_min": 10000000,
+        "annualrevenue_max": 50000000,
+        "numberofemployees_min": 20,
+        "numberofemployees_max": 100,
+        "year_founded": null,
+        "hq_city": "Salt Lake City",
+        "hq_state": "UT"
+      },
+      "industry": {
+        "is_asi_top_40": false,
+        "is_ppai_100": false,
+        "has_asi_number": true,
+        "has_ppai_number": false
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": null,
+        "digital_presence_level": "BasicWebsite",
+        "tech_maturity_score_min": 1,
+        "tech_maturity_score_max": 3
+      },
+      "contacts": {
+        "min_count": 1,
+        "must_include_seniority": ["Owner", "Manager"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 2",
+        "lead_qualification": "HP",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "HALO Branded Solutions",
+      "known_website": "https://www.halo.com",
+      "known_location": "Sterling, IL"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "HALO Branded Solutions, Inc.",
+        "website": "https://www.halo.com",
+        "company_type": "Distributor",
+        "company_subtype": "Full-Service Distributor"
+      },
+      "scale": {
+        "annualrevenue_min": 500000000,
+        "annualrevenue_max": 900000000,
+        "numberofemployees_min": 1500,
+        "numberofemployees_max": 3000,
+        "year_founded": 1950,
+        "hq_city": "Sterling",
+        "hq_state": "IL"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "AdvancedDigitalCommerce",
+        "tech_maturity_score_min": 3,
+        "tech_maturity_score_max": 5
+      },
+      "contacts": {
+        "min_count": 3,
+        "must_include_seniority": ["C-Suite", "VP"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "alphabroder",
+      "known_website": "https://www.alphabroder.com",
+      "known_location": "Trevose, PA"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "alphabroder",
+        "website": "https://www.alphabroder.com",
+        "company_type": "Supplier",
+        "company_subtype": "Apparel Supplier"
+      },
+      "scale": {
+        "annualrevenue_min": 2000000000,
+        "annualrevenue_max": 4000000000,
+        "numberofemployees_min": 3000,
+        "numberofemployees_max": 6000,
+        "year_founded": 1919,
+        "hq_city": "Trevose",
+        "hq_state": "PA"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "AdvancedDigitalCommerce",
+        "tech_maturity_score_min": 4,
+        "tech_maturity_score_max": 5
+      },
+      "contacts": {
+        "min_count": 3,
+        "must_include_seniority": ["C-Suite", "VP", "Director"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "Polyconcept North America",
+      "known_website": "https://www.pcna.com",
+      "known_location": "New Kensington, PA"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "Polyconcept North America, Inc.",
+        "website": "https://www.pcna.com",
+        "company_type": "Supplier",
+        "company_subtype": "Hard Goods Supplier"
+      },
+      "scale": {
+        "annualrevenue_min": 600000000,
+        "annualrevenue_max": 1000000000,
+        "numberofemployees_min": 2000,
+        "numberofemployees_max": 4000,
+        "year_founded": 1912,
+        "hq_city": "New Kensington",
+        "hq_state": "PA"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "AdvancedDigitalCommerce",
+        "tech_maturity_score_min": 3,
+        "tech_maturity_score_max": 5
+      },
+      "contacts": {
+        "min_count": 3,
+        "must_include_seniority": ["C-Suite", "VP"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "Showdown Displays",
+      "known_website": "https://www.showdowndisplays.com",
+      "known_location": "Brooklyn Center, MN"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "Showdown Displays, Inc.",
+        "website": "https://www.showdowndisplays.com",
+        "company_type": "Supplier",
+        "company_subtype": "Hard Goods Supplier"
+      },
+      "scale": {
+        "annualrevenue_min": 50000000,
+        "annualrevenue_max": 150000000,
+        "numberofemployees_min": 200,
+        "numberofemployees_max": 600,
+        "year_founded": 1978,
+        "hq_city": "Brooklyn Center",
+        "hq_state": "MN"
+      },
+      "industry": {
+        "is_asi_top_40": false,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "FunctionalEcommerce",
+        "tech_maturity_score_min": 2,
+        "tech_maturity_score_max": 4
+      },
+      "contacts": {
+        "min_count": 2,
+        "must_include_seniority": ["C-Suite", "Director"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 2",
+        "lead_qualification": "HP",
+        "universe": "Promotional Products"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "company_name": "Proforma",
+      "known_website": "https://www.proforma.com",
+      "known_location": "Independence, OH"
+    },
+    "dossier": {},
+    "expectations": {
+      "identity": {
+        "legal_name": "Proforma, Inc.",
+        "website": "https://www.proforma.com",
+        "company_type": "Hybrid",
+        "company_subtype": "Distributor Network"
+      },
+      "scale": {
+        "annualrevenue_min": 500000000,
+        "annualrevenue_max": 800000000,
+        "numberofemployees_min": 500,
+        "numberofemployees_max": 1500,
+        "year_founded": 1978,
+        "hq_city": "Independence",
+        "hq_state": "OH"
+      },
+      "industry": {
+        "is_asi_top_40": true,
+        "is_ppai_100": true,
+        "has_asi_number": true,
+        "has_ppai_number": true
+      },
+      "tech": {
+        "current_erp": null,
+        "current_ecommerce": "Custom-built",
+        "digital_presence_level": "AdvancedDigitalCommerce",
+        "tech_maturity_score_min": 3,
+        "tech_maturity_score_max": 5
+      },
+      "contacts": {
+        "min_count": 3,
+        "must_include_seniority": ["C-Suite", "VP"],
+        "known_contacts": []
+      },
+      "inference": {
+        "icp_tier": "Tier 1",
+        "lead_qualification": "SR",
+        "universe": "Promotional Products"
+      }
+    }
+  }
+]
+

@@ -1,0 +1,35 @@
+name: promo-evals
+
+on:
+  pull_request:
+    paths:
+      - "promo-evals/**"
+      - "promo_pipeline/**"
+  push:
+    branches: ["main"]
+    paths:
+      - "promo-evals/**"
+      - "promo_pipeline/**"
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: pip install -r promo-evals/requirements.txt
+
+      - name: Run evaluators
+        run: python promo-evals/run_eval.py --dataset promo-evals/datasets/gold_companies.json --out promo-evals/eval_report.json
+
+      - name: Check quality gates
+        run: python promo-evals/check_gates.py --report promo-evals/eval_report.json
+

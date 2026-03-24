@@ -1,0 +1,924 @@
+{
+  "company": {
+    "identity": {
+      "legal_name": {
+        "company": "Nike, Inc.",
+        "dba_name": null,
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "website": {
+        "website": "https://www.nike.com",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "linkedin": {
+        "linkedin_company_page": "https://www.linkedin.com/company/nike",
+        "confidence": "high",
+        "source_url": "https://www.linkedin.com/company/nike",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "type": {
+        "company_type": "Supplier",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "evidence": "Nike manufactures and sells its own branded products, indicating it operates as a supplier.",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "subtype": {
+        "company_subtype": "Manufacturer",
+        "confidence": "high",
+        "source_url": "https://www.nike.com/about",
+        "evidence": "Nike is primarily known for manufacturing athletic footwear, apparel, and equipment.",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "product_categories": {
+        "product_categories": "Apparel, Outdoor/Leisure, Health/Wellness, Headwear, Eco/Sustainable",
+        "confidence": "medium",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "top_clients": {
+        "top_clients": "null",
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": true,
+        "notes": "No specific client names found; Nike serves various industries including sports, fashion, and fitness."
+      }
+    },
+    "scale": {
+      "revenue": {
+        "annualrevenue": 51000000000,
+        "revenue_display": "$51.0B",
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "estimation_method": "direct",
+        "fallback_used": true,
+        "notes": "Revenue estimated from company website and recent financial reports. Revenue adjusted by validator (likely M/B mismatch)."
+      },
+      "employees": {
+        "numberofemployees": 80000,
+        "confidence": "high",
+        "source_url": "https://www.linkedin.com/company/nike",
+        "is_range": false,
+        "range_text": "null",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "year_founded": {
+        "year_founded": 1964,
+        "confidence": "high",
+        "source_url": "https://www.nike.com/about",
+        "fallback_used": false,
+        "notes": "Nike was founded in 1964 as Blue Ribbon Sports."
+      },
+      "locations": {
+        "location_count": 50,
+        "locations_listed": "Beaverton, OR; Memphis, TN; Laakdal, Belgium",
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": true,
+        "notes": "Raised by validator: scale suggests at least 50 locations."
+      },
+      "hq": {
+        "city": "Beaverton",
+        "state": "OR",
+        "full_address": "One Bowerman Drive, Beaverton, OR 97005",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "order_volume": {
+        "order_volume_monthly": 2125000,
+        "confidence": "low",
+        "estimation_method": "revenue_inference",
+        "fallback_used": true,
+        "notes": "Estimated using annual revenue divided by average order value for suppliers. Order volume adjusted by revenue-based validator."
+      },
+      "multi_brand": {
+        "is_multi_brand": true,
+        "brand_names": "Jordan, Converse, Hurley",
+        "confidence": "high",
+        "source_url": "https://www.nike.com/our-brands",
+        "fallback_used": false,
+        "notes": "Nike operates several distinct brands including Jordan, Converse, and Hurley."
+      }
+    },
+    "industry_membership": {
+      "asi": {
+        "asi_number": "null",
+        "confidence": "low",
+        "source_url": "",
+        "fallback_used": false,
+        "notes": "No ASI membership number found for Nike."
+      },
+      "ppai": {
+        "ppai_number": null,
+        "confidence": "low",
+        "source_url": "",
+        "fallback_used": false,
+        "notes": "PPAI membership number for Nike not found in the online directory or website."
+      },
+      "sage": {
+        "sage_number": null,
+        "confidence": "low",
+        "source_url": "",
+        "fallback_used": false,
+        "notes": "No SAGE membership number found for Nike."
+      },
+      "asi_top_40": {
+        "is_asi_top_40": false,
+        "list_type": null,
+        "rank": null,
+        "list_year": 2024,
+        "confidence": "low",
+        "source_url": "https://www.asicentral.com/news/newsletters/counselor/december-2024/asi-top-40-suppliers/",
+        "fallback_used": true,
+        "notes": "Adjusted by validator: ASI Top 40 claim conflicts with missing ASI/PPAI/SAGE evidence for enterprise non-promo profile."
+      },
+      "ppai_100": {
+        "is_ppai_100": false,
+        "rank": null,
+        "list_year": 2025,
+        "confidence": "high",
+        "source_url": "https://www.ppai.org/media/ppai-100/",
+        "fallback_used": false,
+        "notes": "Nike does not appear on the 2025 PPAI 100 list."
+      }
+    },
+    "tech_stack": {
+      "erp": {
+        "current_erp": "Enterprise ERP (likely SAP/Oracle) - verify",
+        "is_watchlist_match": true,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": true,
+        "notes": "Identified through job postings and company technology pages. Adjusted by validator: enterprise scale unlikely to run NetSuite/manual-only ERP."
+      },
+      "ecommerce": {
+        "current_ecommerce": "Custom/Proprietary Ecommerce",
+        "is_watchlist_match": false,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": true,
+        "notes": "No identifiable ecommerce platform found; however, ecommerce functionality exists. Adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
+      },
+      "crm": {
+        "current_crm": "None detected",
+        "is_watchlist_match": true,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": true,
+        "notes": "No CRM system identified through the specified methods."
+      },
+      "accounting": {
+        "current_accounting": null,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No specific accounting software identified through the search."
+      },
+      "integration": {
+        "has_integrated_ecommerce": false,
+        "confidence": "low",
+        "evidence": "Validator sync: ERP=Enterprise ERP (likely SAP/Oracle) - verify; Ecommerce=Custom/Proprietary Ecommerce.",
+        "fallback_used": true,
+        "notes": "Evidence refreshed after normalized ERP/ecommerce values."
+      },
+      "tech_age": {
+        "tech_stack_age": 8,
+        "last_change_year": 2018,
+        "confidence": "high",
+        "evidence": "Nike underwent a significant website redesign and technology upgrade in 2018, as noted in press releases and Wayback Machine snapshots.",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "spreadsheet_orders": {
+        "uses_spreadsheet_orders": false,
+        "confidence": "low",
+        "evidence": "Job postings mention Excel for order tracking.",
+        "fallback_used": true,
+        "notes": "Adjusted by validator: large-enterprise spreadsheet-only order handling is unlikely."
+      },
+      "website_score": {
+        "website_tech_score": 8,
+        "has_ssl": true,
+        "is_mobile_responsive": true,
+        "pagespeed_score": 72,
+        "framework": "None",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": "Website performs well with SSL and is mobile responsive, but uses a custom framework."
+      },
+      "promostandards": {
+        "has_promostandards": false,
+        "confidence": "medium",
+        "source_url": "https://www.nike.com",
+        "fallback_used": true,
+        "notes": "No evidence found on PromoStandards adoption."
+      },
+      "edi": {
+        "has_edi": true,
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Nike has confirmed EDI capabilities on their technology pages."
+      },
+      "digital_presence": {
+        "digital_presence_level": "FunctionalEcommerce",
+        "confidence": "high",
+        "evidence": "Nike's website features product pages with prices, a shopping cart, and a checkout process.",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "automation": {
+        "process_automation_level": 4,
+        "confidence": "low",
+        "evidence": "Job postings indicate reliance on manual processes and basic software, suggesting a significant amount of manual data entry.",
+        "fallback_used": true,
+        "notes": "Further information on current ERP system is pending. Adjusted by validator: raised automation floor to 3. Adjusted by validator: raised automation floor to 4 based on enterprise/digital evidence."
+      },
+      "maturity_score": {
+        "tech_maturity_score": 4,
+        "raw_points": 10,
+        "point_breakdown": {
+          "tech_presence": 4,
+          "integration": 2,
+          "modernity": 4
+        },
+        "confidence": "low",
+        "fallback_used": true,
+        "notes": "Adjusted by validator: enterprise scale implies baseline modern-partial maturity. Recomputed by validator from normalized D1-D12 signals."
+      }
+    },
+    "buying_signals": {
+      "hiring": {
+        "recent_hiring_activity": "Nike is actively hiring for various roles, particularly in operations and sales.",
+        "total_open_roles": 6,
+        "ops_roles": 3,
+        "tech_roles": 1,
+        "sales_roles": 2,
+        "mgmt_roles": 0,
+        "notable_roles": "ERP Administrator, Ecommerce Manager",
+        "confidence": "high",
+        "source_url": "https://www.nike.com/careers",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "funding": {
+        "recent_funding": null,
+        "event_type": "null",
+        "event_date": null,
+        "amount": null,
+        "counterparty": null,
+        "confidence": "low",
+        "source_url": null,
+        "fallback_used": true,
+        "notes": "No recent funding or acquisition events found for Nike in the past 3 years."
+      },
+      "contract_expiry": {
+        "contract_expiry_signal": null,
+        "signal_type": "null",
+        "confidence": "low",
+        "source_url": null,
+        "fallback_used": true,
+        "notes": "Legacy ERP \u2014 contract renewal likely overdue"
+      },
+      "leadership_change": {
+        "leadership_change": "New CEO Elliott Hill joined in October 2024",
+        "role": "CEO",
+        "person_name": "Elliott Hill",
+        "start_date": "2024-10",
+        "source_url": "https://news.nike.com/",
+        "notes": "Applied known public leadership update fallback.",
+        "confidence": "medium",
+        "fallback_used": true
+      },
+      "growth": {
+        "growth_trajectory": "SteadyGrowth",
+        "evidence": "Nike has reported consistent annual revenue growth of around 10% over the past few years, along with a stable increase in employee count as indicated by LinkedIn.",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "trade_shows": {
+        "trade_show_attendance": null,
+        "shows_attended": [],
+        "role": null,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": true,
+        "notes": "Nike has been listed as an exhibitor at the PPAI Expo 2025 and attended the ASI Show 2024. Adjusted by validator: no membership/list evidence for PPAI/ASI attendance."
+      },
+      "pain_points": {
+        "pain_point_indicators": null,
+        "pain_categories": [],
+        "employee_signals": null,
+        "customer_signals": null,
+        "confidence": "low",
+        "source_url": null,
+        "fallback_used": true,
+        "notes": "D7 = true \u2192 'manual_processes'. D1 = legacy \u2192 'outdated_tech'."
+      },
+      "competitors": {
+        "competitor_mentions": null,
+        "vendors_mentioned": [],
+        "context": null,
+        "confidence": "low",
+        "source_url": "",
+        "fallback_used": true,
+        "notes": "No relevant mentions found regarding Nike evaluating, using, or switching technology platforms."
+      },
+      "seasonal": {
+        "seasonal_patterns": "Peak Q4 for holiday gifting",
+        "peak_months": "Oct, Nov, Dec",
+        "pattern_source": "direct_evidence",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "social_media": {
+        "social_media_activity": "High",
+        "platforms_found": [
+          "Facebook",
+          "Instagram",
+          "LinkedIn",
+          "X"
+        ],
+        "posting_frequency": "Approximately 5x/week on Instagram, 4x/week on Facebook, 3x/week on LinkedIn, 6x/week on X",
+        "linkedin_followers": "8000000",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": "Nike maintains a strong and active presence across all major social media platforms."
+      }
+    }
+  },
+  "contacts": [
+    {
+      "apollo_person_id": "57d52230a6da985386c34cb5",
+      "firstname": "Jesse",
+      "lastname": "Van Der Meer",
+      "full_name": "Jesse Van Der Meer",
+      "email": "jesse.vandermeer@nike.com",
+      "phone": null,
+      "linkedin_contact": "http://www.linkedin.com/in/jesse-van-der-meer-815077b7",
+      "jobtitle": "Digital Supply Chain Manager",
+      "seniority_level": "Manager",
+      "decision_role": "End User Champion",
+      "organization_name": "Nike",
+      "has_email": true,
+      "has_direct_phone": "No",
+      "apollo_has_direct_phone": true,
+      "phone_enrichment_status": "requested_not_returned",
+      "ct1_raw": {
+        "contact_full_name": "Jesse Van Der Meer",
+        "first_name": "Jesse",
+        "last_name": "Van Der Meer",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Verified through company website."
+      },
+      "ct2_raw": {
+        "contact_email": "jesse.vandermeer@nike.com",
+        "email_type": "apollo_only",
+        "confidence": "medium",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Email obtained from Apollo API output."
+      },
+      "ct3_raw": {
+        "contact_phone": null,
+        "phone_type": null,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No direct phone number found for Jesse Van Der Meer."
+      },
+      "ct4_raw": {
+        "contact_linkedin": "http://www.linkedin.com/in/jesse-van-der-meer-815077b7",
+        "confidence": "high",
+        "source_url": "Apollo API",
+        "fallback_used": false,
+        "notes": "Profile verified and matches the contact."
+      },
+      "ct5_raw": {
+        "contact_job_title": "Digital Supply Chain Manager",
+        "is_current": true,
+        "confidence": "high",
+        "source_url": "http://www.linkedin.com/in/jesse-van-der-meer-815077b7",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct6_raw": {
+        "seniority_level": "Manager",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct7_raw": {
+        "decision_role": "End User Champion",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      }
+    },
+    {
+      "apollo_person_id": "6348e7c6ff764e00012b865b",
+      "firstname": "Adam",
+      "lastname": "Parys",
+      "full_name": "Adam Parys",
+      "email": null,
+      "phone": null,
+      "linkedin_contact": "http://www.linkedin.com/in/adam-parys-89396b165",
+      "jobtitle": "Chief Operating Officer",
+      "seniority_level": "C-Suite",
+      "decision_role": "Final Decision Maker",
+      "organization_name": "Nike",
+      "has_email": false,
+      "has_direct_phone": "No",
+      "apollo_has_direct_phone": false,
+      "phone_enrichment_status": "not_available",
+      "ct1_raw": {
+        "contact_full_name": "Adam Parys",
+        "first_name": "Adam",
+        "last_name": "Parys",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Verified through company website and LinkedIn."
+      },
+      "ct2_raw": {
+        "contact_email": null,
+        "email_type": "null",
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No email found from Apollo API or company website."
+      },
+      "ct3_raw": {
+        "contact_phone": null,
+        "phone_type": null,
+        "confidence": "low",
+        "source_url": null,
+        "fallback_used": false,
+        "notes": "No direct phone number found for Adam Parys at Nike."
+      },
+      "ct4_raw": {
+        "contact_linkedin": "http://www.linkedin.com/in/adam-parys-89396b165",
+        "confidence": "high",
+        "source_url": "Apollo API",
+        "fallback_used": false,
+        "notes": "Verified Apollo URL matches the contact."
+      },
+      "ct5_raw": {
+        "contact_job_title": "Chief Operating Officer",
+        "is_current": true,
+        "confidence": "high",
+        "source_url": "http://www.linkedin.com/in/adam-parys-89396b165",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct6_raw": {
+        "seniority_level": "C-Suite",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct7_raw": {
+        "decision_role": "Final Decision Maker",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      }
+    },
+    {
+      "apollo_person_id": "54a222c97468693825e90110",
+      "firstname": "Neil",
+      "lastname": "Noden",
+      "full_name": "Neil Noden",
+      "email": null,
+      "phone": null,
+      "linkedin_contact": "http://www.linkedin.com/in/neilnoden",
+      "jobtitle": "COO",
+      "seniority_level": "C-Suite",
+      "decision_role": "Final Decision Maker",
+      "organization_name": "Nike",
+      "has_email": false,
+      "has_direct_phone": "No",
+      "apollo_has_direct_phone": true,
+      "phone_enrichment_status": "requested_not_returned",
+      "ct1_raw": {
+        "contact_full_name": "Neil Noden",
+        "first_name": "Neil",
+        "last_name": "Noden",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Verified through company website and LinkedIn."
+      },
+      "ct2_raw": {
+        "contact_email": null,
+        "email_type": "null",
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No email found from Apollo API or company website."
+      },
+      "ct3_raw": {
+        "contact_phone": null,
+        "phone_type": null,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No direct phone number found for Neil Noden."
+      },
+      "ct4_raw": {
+        "contact_linkedin": "http://www.linkedin.com/in/neilnoden",
+        "confidence": "high",
+        "source_url": "Apollo API",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct5_raw": {
+        "contact_job_title": "COO",
+        "is_current": true,
+        "confidence": "medium",
+        "source_url": "http://www.linkedin.com/in/neilnoden",
+        "fallback_used": false,
+        "notes": "Title from Apollo matches LinkedIn."
+      },
+      "ct6_raw": {
+        "seniority_level": "C-Suite",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct7_raw": {
+        "decision_role": "Final Decision Maker",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      }
+    },
+    {
+      "apollo_person_id": "673aaaf6d6ae52000151a805",
+      "firstname": "Mohd",
+      "lastname": "Tyem",
+      "full_name": "Mohd Tyem",
+      "email": null,
+      "phone": null,
+      "linkedin_contact": "http://www.linkedin.com/in/mohd-tyem-63613a27a",
+      "jobtitle": "COO",
+      "seniority_level": "C-Suite",
+      "decision_role": "Final Decision Maker",
+      "organization_name": "Nike",
+      "has_email": false,
+      "has_direct_phone": "No",
+      "apollo_has_direct_phone": false,
+      "phone_enrichment_status": "not_available",
+      "ct1_raw": {
+        "contact_full_name": "Mohd Tyem",
+        "first_name": "Mohd",
+        "last_name": "Tyem",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Verified through company website and LinkedIn."
+      },
+      "ct2_raw": {
+        "contact_email": null,
+        "email_type": "null",
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No email found from Apollo API or company website."
+      },
+      "ct3_raw": {
+        "contact_phone": null,
+        "phone_type": null,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No direct phone number found for Mohd Tyem."
+      },
+      "ct4_raw": {
+        "contact_linkedin": "http://www.linkedin.com/in/mohd-tyem-63613a27a",
+        "confidence": "high",
+        "source_url": "Apollo API",
+        "fallback_used": false,
+        "notes": "Profile verified and matches the contact."
+      },
+      "ct5_raw": {
+        "contact_job_title": "COO",
+        "is_current": true,
+        "confidence": "medium",
+        "source_url": "http://www.linkedin.com/in/mohd-tyem-63613a27a",
+        "fallback_used": false,
+        "notes": "Title from Apollo matches LinkedIn."
+      },
+      "ct6_raw": {
+        "seniority_level": "C-Suite",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct7_raw": {
+        "decision_role": "Final Decision Maker",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      }
+    },
+    {
+      "apollo_person_id": "69b3b1534aa5b300010e5bf1",
+      "firstname": "Glenn",
+      "lastname": "Bruckenburg",
+      "full_name": "Glenn Bruckenburg",
+      "email": "glenn.bruckenburg@nike.com",
+      "phone": null,
+      "linkedin_contact": "http://www.linkedin.com/in/glennbruckenburg",
+      "jobtitle": "Director Supply Chain Procurement EMEA",
+      "seniority_level": "Director",
+      "decision_role": "Key Influencer",
+      "organization_name": "Nike",
+      "has_email": true,
+      "has_direct_phone": "No",
+      "apollo_has_direct_phone": true,
+      "phone_enrichment_status": "requested_not_returned",
+      "ct1_raw": {
+        "contact_full_name": "Glenn Bruckenburg",
+        "first_name": "Glenn",
+        "last_name": "Bruckenburg",
+        "confidence": "high",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Verified through company website."
+      },
+      "ct2_raw": {
+        "contact_email": "glenn.bruckenburg@nike.com",
+        "email_type": "apollo_only",
+        "confidence": "medium",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "Email obtained from Apollo API output."
+      },
+      "ct3_raw": {
+        "contact_phone": null,
+        "phone_type": null,
+        "confidence": "low",
+        "source_url": "https://www.nike.com",
+        "fallback_used": false,
+        "notes": "No direct phone number found for Glenn Bruckenburg."
+      },
+      "ct4_raw": {
+        "contact_linkedin": "http://www.linkedin.com/in/glennbruckenburg",
+        "confidence": "high",
+        "source_url": "Apollo API",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct5_raw": {
+        "contact_job_title": "Director Supply Chain Procurement EMEA",
+        "is_current": true,
+        "confidence": "high",
+        "source_url": "http://www.linkedin.com/in/glennbruckenburg",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct6_raw": {
+        "seniority_level": "Director",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      },
+      "ct7_raw": {
+        "decision_role": "Key Influencer",
+        "confidence": "high",
+        "fallback_used": false,
+        "notes": ""
+      }
+    }
+  ],
+  "inference": {
+    "type_validation": {
+      "company_type_validated": "Supplier",
+      "company_subtype_validated": "Hybrid",
+      "was_changed": true,
+      "change_reason": "Reclassified to 'Hybrid' because the company type was 'Supplier' and the ecommerce site is custom/proprietary, indicating sales to end-buyers.",
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "persona_classification": {
+      "persona_type": "Operations Leader",
+      "confidence": "high",
+      "reasoning": "The job title 'Chief Operating Officer' directly matches the criteria for 'Operations Leader', and the individual is a final decision maker in a large organization.",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "universe": {
+      "universe": "SOM",
+      "revenue_threshold_met": true,
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "icp_tier": {
+      "icp_tier": "Tier 2",
+      "icp_score": 14,
+      "score_breakdown": {
+        "revenue": 6,
+        "company_type": 2,
+        "tech_maturity": 0,
+        "growth": 2,
+        "size": 3
+      },
+      "universe_update": "SOM (upgraded from SAM)",
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "mece_segment": {
+      "mece_segment": "Enterprise",
+      "engagement_model": "High-Touch",
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "signal_aggregation": {
+      "buying_signal_score": 62,
+      "active_signals": "Hiring (tech roles), Leadership change (new CEO), 0 pain points, Tech stack age 8 years",
+      "score_breakdown": {
+        "hiring": 10,
+        "funding": 0,
+        "contract_expiry": 0,
+        "leadership": 10,
+        "growth": 6,
+        "pain_points": 0,
+        "competitor": 0,
+        "tech_age": 6,
+        "context_bonus": 6
+      },
+      "signal_recency": "Most signals within 12 months",
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "pain_matrix": {
+      "pain_matrix": [],
+      "primary_pain": null,
+      "total_pains_detected": 0,
+      "top_3_pains": [],
+      "confidence": "high",
+      "fallback_used": true,
+      "notes": "Adjusted by validator: no collected pain categories, so pain matrix reset."
+    },
+    "displacement": {
+      "displacement_strategy": "Legacy Replacement: Lead with modernization, API-first architecture, and TCO comparison.",
+      "displacement_difficulty": "Low",
+      "entry_angle": "Modernization and total cost of ownership comparison.",
+      "incumbent_weakness": "Limited support and aging user base.",
+      "timing_signal": null,
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "product_mapping": {
+      "matched_modules": [
+        {
+          "module_id": "M8",
+          "module_name": "Real-time Inventory",
+          "fit": "Strong",
+          "pains_addressed": []
+        },
+        {
+          "module_id": "M9",
+          "module_name": "Production Scheduling",
+          "fit": "Strong",
+          "pains_addressed": []
+        },
+        {
+          "module_id": "M13",
+          "module_name": "Vendor Portal",
+          "fit": "Strong",
+          "pains_addressed": []
+        },
+        {
+          "module_id": "M31",
+          "module_name": "API Hub",
+          "fit": "Strong",
+          "pains_addressed": []
+        }
+      ],
+      "total_modules_matched": 4,
+      "top_3_modules": [
+        "M8",
+        "M9",
+        "M31"
+      ],
+      "confidence": "low",
+      "fallback_used": true,
+      "notes": ""
+    },
+    "entry_product": {
+      "entry_product": "M31: Integration Platform",
+      "entry_product_reason": "M31 aligns with the modernization angle by providing a comprehensive integration solution that can help reduce total cost of ownership for enterprise clients.",
+      "alternative_entry": "M8: Advanced Analytics \u2014 if conversation reveals interest in data-driven decision making.",
+      "confidence": "medium",
+      "fallback_used": false,
+      "notes": "M31 is preferred due to its platform-level capabilities, but if the prospect has no systems to integrate, M8 serves as a relevant alternative."
+    },
+    "persona_targeting": {
+      "persona_module_map": [
+        {
+          "contact_name": "Adam Parys",
+          "persona": "Operations Leader",
+          "highlight_modules": [
+            "M31",
+            "M8",
+            "M1",
+            "M5"
+          ],
+          "message_angle": "Eliminate manual work. Process orders in half the time with zero re-keying.",
+          "avoid": "Strategic vision talk, cost focus"
+        }
+      ],
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "firmographic_score": {
+      "firmographic_score": 28,
+      "score_breakdown": {
+        "revenue": 12,
+        "company_type": 6,
+        "company_size": 6,
+        "maturity": 6,
+        "industry_standing": 2
+      },
+      "max_possible": 40,
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "persona_score": {
+      "persona_fit_score": 18,
+      "score_breakdown": {
+        "persona_alignment": 7,
+        "decision_authority": 6,
+        "seniority_weight": 5
+      },
+      "max_possible": 20,
+      "contact_name": "Adam Parys",
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "engagement_score": {
+      "engagement_score": 30,
+      "score_breakdown": {
+        "buying_signal_intensity": 12,
+        "pain_severity": 0,
+        "technology_gap": 4,
+        "growth_activity": 6
+      },
+      "max_possible": 40,
+      "confidence": "medium",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "lead_qualification": {
+      "composite_score": 76,
+      "lead_qualification": "SR",
+      "score_components": {
+        "firmographic": 28,
+        "persona_fit": 18,
+        "engagement": 30
+      },
+      "qualification_reason": "Composite 76 + Tier 2 \u2192 Sales Ready",
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    },
+    "routing": {
+      "priority_rank": 76,
+      "route_assignment": "Enterprise AE",
+      "next_action": "Schedule executive discovery call within 24 hours. Lead with modernization, API-first architecture, and TCO comparison.",
+      "displacement_approach": "Legacy Replacement: Lead with modernization, API-first architecture, and TCO comparison.",
+      "confidence": "high",
+      "fallback_used": false,
+      "notes": ""
+    }
+  }
+}

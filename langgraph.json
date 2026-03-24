@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "python_version": "3.11",
+  "graphs": {
+    "promo_enrichment": "./promo_pipeline/graph.py:pipeline"
+  },
+  "env": ".env"
+}

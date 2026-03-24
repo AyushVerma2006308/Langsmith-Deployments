@@ -1,0 +1,1855 @@
+{
+  "dataset": "D:\\Mini Agents\\Enrichment Agent\\promo-evals\\datasets\\gold_companies.json",
+  "summary": {
+    "samples": 10,
+    "total_checks": 170,
+    "passed_checks": 160,
+    "failed_checks": 10,
+    "pass_rate": 0.9412,
+    "failed_by_severity": {
+      "major": 10
+    }
+  },
+  "results": [
+    {
+      "company": "record_1",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_2",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_3",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_4",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_5",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_6",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_7",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_8",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_9",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "company": "record_10",
+      "status": "evaluated",
+      "checks": [
+        {
+          "id": "rules.revenue_scale_consistency",
+          "passed": true,
+          "severity": "critical",
+          "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
+          "details": {
+            "annualrevenue": null,
+            "revenue_display": "",
+            "ratio": null
+          }
+        },
+        {
+          "id": "rules.single_lead_label",
+          "passed": false,
+          "severity": "major",
+          "message": "Lead qualification must be exactly one allowed label.",
+          "details": {
+            "lead_qualification": "",
+            "allowed": [
+              "HP",
+              "MQL",
+              "SR",
+              "Unqualified"
+            ]
+          }
+        },
+        {
+          "id": "rules.phone_flag_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "If has_direct_phone is Yes, phone should not be empty.",
+          "details": {
+            "contradictions": []
+          }
+        },
+        {
+          "id": "rules.pain_collection_consistency",
+          "passed": true,
+          "severity": "major",
+          "message": "Detected pain count should align with collected pain categories.",
+          "details": {
+            "pain_categories": [],
+            "total_pains_detected": null
+          }
+        },
+        {
+          "id": "rules.universe_alignment",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Final universe and universe_update should not conflict.",
+          "details": {
+            "universe": "",
+            "universe_update": ""
+          }
+        },
+        {
+          "id": "plausibility.enterprise_tech_maturity_floor",
+          "passed": true,
+          "severity": "major",
+          "message": "Enterprise companies should not have very low tech maturity.",
+          "details": {
+            "enterprise": false,
+            "tech_maturity_score": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_automation_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise companies should usually have non-trivial process automation.",
+          "details": {
+            "enterprise": false,
+            "process_automation_level": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_ecommerce_presence",
+          "passed": true,
+          "severity": "critical",
+          "message": "Enterprise digital brands should not have ecommerce marked as None.",
+          "details": {
+            "enterprise": false,
+            "current_ecommerce": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_order_volume_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Monthly order volume should be plausible for enterprise scale.",
+          "details": {
+            "enterprise": false,
+            "order_volume_monthly": null
+          }
+        },
+        {
+          "id": "plausibility.enterprise_location_floor",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Enterprise location count should not be implausibly low.",
+          "details": {
+            "enterprise": false,
+            "location_count": null
+          }
+        },
+        {
+          "id": "hallucination.high_confidence_must_have_source",
+          "passed": true,
+          "severity": "major",
+          "message": "High-confidence claims should include a source_url when the field exists.",
+          "details": {
+            "violations": [],
+            "violation_count": 0
+          }
+        },
+        {
+          "id": "hallucination.trade_show_support",
+          "passed": true,
+          "severity": "moderate",
+          "message": "Trade show attendance should not be low-confidence when explicit shows are listed.",
+          "details": {
+            "shows_attended": [],
+            "role": null,
+            "confidence": ""
+          }
+        },
+        {
+          "id": "hallucination.ecommerce_field_note_conflict",
+          "passed": true,
+          "severity": "major",
+          "message": "Structured field value should not contradict its supporting notes.",
+          "details": {
+            "current_ecommerce": "",
+            "notes": ""
+          }
+        },
+        {
+          "id": "contact_quality.relevant_title_ratio",
+          "passed": true,
+          "severity": "major",
+          "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
+          "details": {
+            "total": 0,
+            "relevant": 0,
+            "relevant_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.hr_overrepresentation",
+          "passed": true,
+          "severity": "major",
+          "message": "HR/Talent contacts should not dominate the shortlist.",
+          "details": {
+            "total": 0,
+            "hr_like": 0,
+            "hr_ratio": 0.0
+          }
+        },
+        {
+          "id": "contact_quality.decision_maker_presence",
+          "passed": true,
+          "severity": "moderate",
+          "message": "At least one decision maker/influencer should be present when contacts exist.",
+          "details": {
+            "total": 0,
+            "decision_makers": 0
+          }
+        },
+        {
+          "id": "contact_quality.phone_resolution_ratio",
+          "passed": true,
+          "severity": "moderate",
+          "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
+          "details": {
+            "apollo_has_direct_phone_count": 0,
+            "resolved_phone_count": 0
+          }
+        }
+      ]
+    }
+  ]
+}

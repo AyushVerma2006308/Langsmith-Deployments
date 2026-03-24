@@ -1,0 +1,13 @@
+langgraph
+langgraph-cli[inmem] ; python_version >= "3.11"
+langchain-core
+langchain-openai
+python-dotenv
+httpx
+requests
+pydantic
+tenacity
+tqdm
+serpapi
+streamlit
+langsmith
