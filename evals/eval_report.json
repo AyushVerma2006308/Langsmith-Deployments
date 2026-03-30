@@ -3,11 +3,12 @@
   "summary": {
     "samples": 10,
     "total_checks": 170,
-    "passed_checks": 160,
-    "failed_checks": 10,
-    "pass_rate": 0.9412,
+    "passed_checks": 157,
+    "failed_checks": 13,
+    "pass_rate": 0.9235,
     "failed_by_severity": {
-      "major": 10
+      "moderate": 10,
+      "major": 3
     }
   },
   "results": [
@@ -21,18 +22,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 1367900,
+            "revenue_display": "$1.4M",
+            "ratio": 1.0234666276774618
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -56,8 +57,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -66,8 +70,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -77,7 +81,7 @@
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
             "enterprise": false,
-            "tech_maturity_score": null
+            "tech_maturity_score": 2
           }
         },
         {
@@ -87,7 +91,7 @@
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
             "enterprise": false,
-            "process_automation_level": null
+            "process_automation_level": 3
           }
         },
         {
@@ -97,7 +101,7 @@
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
             "enterprise": false,
-            "current_ecommerce": null
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -107,7 +111,7 @@
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
             "enterprise": false,
-            "order_volume_monthly": null
+            "order_volume_monthly": 213
           }
         },
         {
@@ -117,7 +121,7 @@
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
             "enterprise": false,
-            "location_count": null
+            "location_count": 1
           }
         },
         {
@@ -138,7 +142,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -147,8 +151,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "the website has ecommerce functionality but does not match any known platforms. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -157,9 +161,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -168,7 +172,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -179,17 +183,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 5
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 5,
             "resolved_phone_count": 0
           }
         }
@@ -205,18 +209,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 301900000,
+            "revenue_display": "$301.9M",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -240,8 +244,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -250,8 +257,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -261,7 +268,7 @@
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
             "enterprise": false,
-            "tech_maturity_score": null
+            "tech_maturity_score": 3
           }
         },
         {
@@ -271,7 +278,7 @@
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
             "enterprise": false,
-            "process_automation_level": null
+            "process_automation_level": 3
           }
         },
         {
@@ -281,7 +288,7 @@
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
             "enterprise": false,
-            "current_ecommerce": null
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -291,7 +298,7 @@
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
             "enterprise": false,
-            "order_volume_monthly": null
+            "order_volume_monthly": 12579
           }
         },
         {
@@ -301,7 +308,7 @@
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
             "enterprise": false,
-            "location_count": null
+            "location_count": 5
           }
         },
         {
@@ -322,7 +329,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -331,8 +338,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "no shopping/ordering capability detected on the website. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -341,9 +348,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -352,7 +359,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -363,17 +370,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 3
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 5,
             "resolved_phone_count": 0
           }
         }
@@ -389,18 +396,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 2100000000,
+            "revenue_display": "$2.1B",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -424,8 +431,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -434,8 +444,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -444,8 +454,8 @@
           "severity": "major",
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
-            "enterprise": false,
-            "tech_maturity_score": null
+            "enterprise": true,
+            "tech_maturity_score": 4
           }
         },
         {
@@ -454,8 +464,8 @@
           "severity": "moderate",
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
-            "enterprise": false,
-            "process_automation_level": null
+            "enterprise": true,
+            "process_automation_level": 4
           }
         },
         {
@@ -464,8 +474,8 @@
           "severity": "critical",
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
-            "enterprise": false,
-            "current_ecommerce": null
+            "enterprise": true,
+            "current_ecommerce": "Custom-built"
           }
         },
         {
@@ -474,8 +484,8 @@
           "severity": "moderate",
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
-            "enterprise": false,
-            "order_volume_monthly": null
+            "enterprise": true,
+            "order_volume_monthly": 87500
           }
         },
         {
@@ -484,18 +494,24 @@
           "severity": "moderate",
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
-            "enterprise": false,
-            "location_count": null
+            "enterprise": true,
+            "location_count": 10
           }
         },
         {
           "id": "hallucination.high_confidence_must_have_source",
-          "passed": true,
+          "passed": false,
           "severity": "major",
           "message": "High-confidence claims should include a source_url when the field exists.",
           "details": {
-            "violations": [],
-            "violation_count": 0
+            "violations": [
+              {
+                "path": "root.company.buying_signals.funding",
+                "confidence": "high",
+                "source_url": ""
+              }
+            ],
+            "violation_count": 1
           }
         },
         {
@@ -506,7 +522,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -515,8 +531,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom-built",
+            "notes": "sanmar has transitioned to a new e-commerce web platform that blends their familiar design with upgraded technology."
           }
         },
         {
@@ -525,9 +541,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -536,7 +552,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -547,17 +563,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 1
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 5,
             "resolved_phone_count": 0
           }
         }
@@ -573,18 +589,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 223300000,
+            "revenue_display": "$223.3M",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -608,8 +624,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -618,8 +637,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -629,7 +648,7 @@
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
             "enterprise": false,
-            "tech_maturity_score": null
+            "tech_maturity_score": 3
           }
         },
         {
@@ -639,7 +658,7 @@
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
             "enterprise": false,
-            "process_automation_level": null
+            "process_automation_level": 3
           }
         },
         {
@@ -649,7 +668,7 @@
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
             "enterprise": false,
-            "current_ecommerce": null
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -659,7 +678,7 @@
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
             "enterprise": false,
-            "order_volume_monthly": null
+            "order_volume_monthly": 9304
           }
         },
         {
@@ -669,7 +688,7 @@
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
             "enterprise": false,
-            "location_count": null
+            "location_count": 5
           }
         },
         {
@@ -690,7 +709,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -699,8 +718,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "the website has ecommerce functionality, but the specific platform could not be identified. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -709,9 +728,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -720,7 +739,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -731,17 +750,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 2
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 4,
             "resolved_phone_count": 0
           }
         }
@@ -757,18 +776,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 11200000,
+            "revenue_display": "$11.2M",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -792,8 +811,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -802,8 +824,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -813,7 +835,7 @@
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
             "enterprise": false,
-            "tech_maturity_score": null
+            "tech_maturity_score": 2
           }
         },
         {
@@ -823,7 +845,7 @@
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
             "enterprise": false,
-            "process_automation_level": null
+            "process_automation_level": 3
           }
         },
         {
@@ -833,7 +855,7 @@
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
             "enterprise": false,
-            "current_ecommerce": null
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -843,7 +865,7 @@
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
             "enterprise": false,
-            "order_volume_monthly": null
+            "order_volume_monthly": 400
           }
         },
         {
@@ -853,17 +875,23 @@
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
             "enterprise": false,
-            "location_count": null
+            "location_count": 3
           }
         },
         {
           "id": "hallucination.high_confidence_must_have_source",
-          "passed": true,
+          "passed": false,
           "severity": "major",
           "message": "High-confidence claims should include a source_url when the field exists.",
           "details": {
-            "violations": [],
-            "violation_count": 0
+            "violations": [
+              {
+                "path": "root.company.buying_signals.funding",
+                "confidence": "high",
+                "source_url": ""
+              }
+            ],
+            "violation_count": 1
           }
         },
         {
@@ -874,7 +902,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -883,8 +911,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "the website has ecommerce functionality with a shopping cart, but the specific platform powering it could not be identified. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -893,9 +921,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 1,
+            "relevant": 1,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -904,18 +932,18 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 1,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
         },
         {
           "id": "contact_quality.decision_maker_presence",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
+            "total": 1,
             "decision_makers": 0
           }
         },
@@ -941,18 +969,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 1000000000,
+            "revenue_display": "$1.0B",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -976,8 +1004,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -986,8 +1017,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -996,8 +1027,8 @@
           "severity": "major",
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
-            "enterprise": false,
-            "tech_maturity_score": null
+            "enterprise": true,
+            "tech_maturity_score": 4
           }
         },
         {
@@ -1006,8 +1037,8 @@
           "severity": "moderate",
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
-            "enterprise": false,
-            "process_automation_level": null
+            "enterprise": true,
+            "process_automation_level": 4
           }
         },
         {
@@ -1016,8 +1047,8 @@
           "severity": "critical",
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
-            "enterprise": false,
-            "current_ecommerce": null
+            "enterprise": true,
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -1026,8 +1057,8 @@
           "severity": "moderate",
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
-            "enterprise": false,
-            "order_volume_monthly": null
+            "enterprise": true,
+            "order_volume_monthly": 104166
           }
         },
         {
@@ -1036,8 +1067,8 @@
           "severity": "moderate",
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
-            "enterprise": false,
-            "location_count": null
+            "enterprise": true,
+            "location_count": 42
           }
         },
         {
@@ -1058,7 +1089,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -1067,8 +1098,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "no shopping/ordering capability identified on the website. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -1077,9 +1108,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -1088,7 +1119,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -1099,17 +1130,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 1
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 5,
             "resolved_phone_count": 0
           }
         }
@@ -1125,18 +1156,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 2000000000,
+            "revenue_display": "$2.0B",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -1160,8 +1191,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -1170,8 +1204,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -1180,8 +1214,8 @@
           "severity": "major",
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
-            "enterprise": false,
-            "tech_maturity_score": null
+            "enterprise": true,
+            "tech_maturity_score": 4
           }
         },
         {
@@ -1190,8 +1224,8 @@
           "severity": "moderate",
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
-            "enterprise": false,
-            "process_automation_level": null
+            "enterprise": true,
+            "process_automation_level": 4
           }
         },
         {
@@ -1200,8 +1234,8 @@
           "severity": "critical",
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
-            "enterprise": false,
-            "current_ecommerce": null
+            "enterprise": true,
+            "current_ecommerce": "Shopify"
           }
         },
         {
@@ -1210,18 +1244,18 @@
           "severity": "moderate",
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
-            "enterprise": false,
-            "order_volume_monthly": null
+            "enterprise": true,
+            "order_volume_monthly": 83333
           }
         },
         {
           "id": "plausibility.enterprise_location_floor",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
-            "enterprise": false,
-            "location_count": null
+            "enterprise": true,
+            "location_count": 5
           }
         },
         {
@@ -1242,7 +1276,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -1251,8 +1285,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Shopify",
+            "notes": "evidence from multiple sources indicates that alphabroder utilizes shopify for its ecommerce platform."
           }
         },
         {
@@ -1309,18 +1343,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 682300000,
+            "revenue_display": "$682.3M",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -1344,8 +1378,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "slow_turnaround",
+              "poor_communication"
+            ],
+            "total_pains_detected": 3
           }
         },
         {
@@ -1354,8 +1391,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -1365,7 +1402,7 @@
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
             "enterprise": false,
-            "tech_maturity_score": null
+            "tech_maturity_score": 3
           }
         },
         {
@@ -1375,7 +1412,7 @@
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
             "enterprise": false,
-            "process_automation_level": null
+            "process_automation_level": 3
           }
         },
         {
@@ -1385,7 +1422,7 @@
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
             "enterprise": false,
-            "current_ecommerce": null
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -1395,7 +1432,7 @@
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
             "enterprise": false,
-            "order_volume_monthly": null
+            "order_volume_monthly": 28429
           }
         },
         {
@@ -1405,7 +1442,7 @@
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
             "enterprise": false,
-            "location_count": null
+            "location_count": 6
           }
         },
         {
@@ -1426,7 +1463,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -1435,8 +1472,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "no shopping/ordering capability detected on the website. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -1445,9 +1482,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -1456,7 +1493,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -1467,17 +1504,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 2
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 5,
             "resolved_phone_count": 0
           }
         }
@@ -1493,18 +1530,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 67900000,
+            "revenue_display": "$67.9M",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -1528,8 +1565,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -1538,8 +1578,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -1549,7 +1589,7 @@
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
             "enterprise": false,
-            "tech_maturity_score": null
+            "tech_maturity_score": 2
           }
         },
         {
@@ -1559,7 +1599,7 @@
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
             "enterprise": false,
-            "process_automation_level": null
+            "process_automation_level": 3
           }
         },
         {
@@ -1569,7 +1609,7 @@
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
             "enterprise": false,
-            "current_ecommerce": null
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -1579,7 +1619,7 @@
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
             "enterprise": false,
-            "order_volume_monthly": null
+            "order_volume_monthly": 400
           }
         },
         {
@@ -1589,7 +1629,7 @@
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
             "enterprise": false,
-            "location_count": null
+            "location_count": 3
           }
         },
         {
@@ -1610,7 +1650,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -1619,8 +1659,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "the website has ecommerce functionality but does not allow direct consumer purchases; it is primarily for distributors and resellers. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -1629,9 +1669,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -1640,7 +1680,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -1651,17 +1691,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 3
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 4,
             "resolved_phone_count": 0
           }
         }
@@ -1677,18 +1717,18 @@
           "severity": "critical",
           "message": "Revenue numeric and display magnitudes should align (avoid B/M mismatch).",
           "details": {
-            "annualrevenue": null,
-            "revenue_display": "",
-            "ratio": null
+            "annualrevenue": 600000000,
+            "revenue_display": "$600.0M",
+            "ratio": 1.0
           }
         },
         {
           "id": "rules.single_lead_label",
-          "passed": false,
+          "passed": true,
           "severity": "major",
           "message": "Lead qualification must be exactly one allowed label.",
           "details": {
-            "lead_qualification": "",
+            "lead_qualification": "SR",
             "allowed": [
               "HP",
               "MQL",
@@ -1712,8 +1752,11 @@
           "severity": "major",
           "message": "Detected pain count should align with collected pain categories.",
           "details": {
-            "pain_categories": [],
-            "total_pains_detected": null
+            "pain_categories": [
+              "manual_processes",
+              "outdated_tech"
+            ],
+            "total_pains_detected": 12
           }
         },
         {
@@ -1722,8 +1765,8 @@
           "severity": "moderate",
           "message": "Final universe and universe_update should not conflict.",
           "details": {
-            "universe": "",
-            "universe_update": ""
+            "universe": "SOM",
+            "universe_update": "SOM (upgraded from SAM)"
           }
         },
         {
@@ -1733,7 +1776,7 @@
           "message": "Enterprise companies should not have very low tech maturity.",
           "details": {
             "enterprise": false,
-            "tech_maturity_score": null
+            "tech_maturity_score": 2
           }
         },
         {
@@ -1743,7 +1786,7 @@
           "message": "Enterprise companies should usually have non-trivial process automation.",
           "details": {
             "enterprise": false,
-            "process_automation_level": null
+            "process_automation_level": 3
           }
         },
         {
@@ -1753,7 +1796,7 @@
           "message": "Enterprise digital brands should not have ecommerce marked as None.",
           "details": {
             "enterprise": false,
-            "current_ecommerce": null
+            "current_ecommerce": "Custom/Proprietary Ecommerce"
           }
         },
         {
@@ -1763,7 +1806,7 @@
           "message": "Monthly order volume should be plausible for enterprise scale.",
           "details": {
             "enterprise": false,
-            "order_volume_monthly": null
+            "order_volume_monthly": 62500
           }
         },
         {
@@ -1773,17 +1816,23 @@
           "message": "Enterprise location count should not be implausibly low.",
           "details": {
             "enterprise": false,
-            "location_count": null
+            "location_count": 5
           }
         },
         {
           "id": "hallucination.high_confidence_must_have_source",
-          "passed": true,
+          "passed": false,
           "severity": "major",
           "message": "High-confidence claims should include a source_url when the field exists.",
           "details": {
-            "violations": [],
-            "violation_count": 0
+            "violations": [
+              {
+                "path": "root.company.buying_signals.funding",
+                "confidence": "high",
+                "source_url": ""
+              }
+            ],
+            "violation_count": 1
           }
         },
         {
@@ -1794,7 +1843,7 @@
           "details": {
             "shows_attended": [],
             "role": null,
-            "confidence": ""
+            "confidence": "low"
           }
         },
         {
@@ -1803,8 +1852,8 @@
           "severity": "major",
           "message": "Structured field value should not contradict its supporting notes.",
           "details": {
-            "current_ecommerce": "",
-            "notes": ""
+            "current_ecommerce": "Custom/Proprietary Ecommerce",
+            "notes": "no clear ecommerce platform identified; the website offers ecommerce solutions but does not indicate a specific platform. adjusted by validator: large enterprise with active website unlikely to have no ecommerce."
           }
         },
         {
@@ -1813,9 +1862,9 @@
           "severity": "major",
           "message": "At least 60% contacts should be relevant to operations/procurement/IT GTM.",
           "details": {
-            "total": 0,
-            "relevant": 0,
-            "relevant_ratio": 0.0
+            "total": 5,
+            "relevant": 5,
+            "relevant_ratio": 1.0
           }
         },
         {
@@ -1824,7 +1873,7 @@
           "severity": "major",
           "message": "HR/Talent contacts should not dominate the shortlist.",
           "details": {
-            "total": 0,
+            "total": 5,
             "hr_like": 0,
             "hr_ratio": 0.0
           }
@@ -1835,17 +1884,17 @@
           "severity": "moderate",
           "message": "At least one decision maker/influencer should be present when contacts exist.",
           "details": {
-            "total": 0,
-            "decision_makers": 0
+            "total": 5,
+            "decision_makers": 4
           }
         },
         {
           "id": "contact_quality.phone_resolution_ratio",
-          "passed": true,
+          "passed": false,
           "severity": "moderate",
           "message": "If Apollo indicates direct phones available, at least one phone should resolve.",
           "details": {
-            "apollo_has_direct_phone_count": 0,
+            "apollo_has_direct_phone_count": 5,
             "resolved_phone_count": 0
           }
         }

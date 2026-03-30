@@ -1,14 +1,14 @@
-name: promo-evals
+name: evals
 
 on:
   pull_request:
     paths:
-      - "promo-evals/**"
+      - "evals/**"
       - "promo_pipeline/**"
   push:
     branches: ["main"]
     paths:
-      - "promo-evals/**"
+      - "evals/**"
       - "promo_pipeline/**"
 
 jobs:
@@ -25,11 +25,10 @@ jobs:
           python-version: "3.11"
 
       - name: Install deps
-        run: pip install -r promo-evals/requirements.txt
+        run: pip install -r evals/requirements.txt
 
       - name: Run evaluators
-        run: python promo-evals/run_eval.py --dataset promo-evals/datasets/gold_companies.json --out promo-evals/eval_report.json
+        run: python evals/run_eval.py --dataset evals/datasets/gold_companies.json --out evals/eval_report.json
 
       - name: Check quality gates
-        run: python promo-evals/check_gates.py --report promo-evals/eval_report.json
-
+        run: python evals/check_gates.py --report evals/eval_report.json

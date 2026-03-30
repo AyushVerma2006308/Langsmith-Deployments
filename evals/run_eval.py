@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -13,14 +14,31 @@ from evaluators.hallucination import evaluate_hallucination
 from evaluators.plausibility import evaluate_plausibility
 from evaluators.rules import evaluate_rules
 
+try:
+    from langsmith import traceable
+    from langsmith.schemas import Attachment
+except Exception:  # pragma: no cover
+    Attachment = None  # type: ignore
+
+    def traceable(*_args: Any, **_kwargs: Any):
+        def _inner(fn: Any) -> Any:
+            return fn
+
+        return _inner
+
 
 def _resolve_input_path(root: Path, raw_path: str) -> Path:
     candidate = Path(raw_path)
     if candidate.is_absolute():
         return candidate
+    if candidate.exists():
+        return candidate.resolve()
+    dataset_candidate = (root / "datasets" / candidate).resolve()
+    if dataset_candidate.exists():
+        return dataset_candidate
     # Respect paths provided from current working directory, even if file
     # does not exist yet (for output paths).
-    if candidate.exists() or candidate.parent.exists():
+    if candidate.parent.exists():
         return candidate.resolve()
     return (root / candidate).resolve()
 
@@ -64,6 +82,36 @@ def _summarize(all_checks: list[dict[str, Any]], sample_count: int) -> dict[str,
     }
 
 
+@traceable(name="promo-evals.record-evaluation", run_type="chain")
+def _evaluate_record(company: str, dossier: dict[str, Any]) -> list[dict[str, Any]]:
+    checks: list[dict[str, Any]] = []
+    checks.extend(evaluate_rules(dossier))
+    checks.extend(evaluate_plausibility(dossier))
+    checks.extend(evaluate_hallucination(dossier))
+    checks.extend(evaluate_contact_quality(dossier))
+    return checks
+
+
+@traceable(name="promo-evals.eval-report", run_type="chain")
+def _log_eval_report(
+    report_meta: dict[str, Any],
+    report_summary: dict[str, Any],
+    eval_report_json: Attachment,  # type: ignore[valid-type]
+) -> dict[str, Any]:
+    size = 0
+    try:
+        blob = getattr(eval_report_json, "data", b"")
+        if isinstance(blob, bytes):
+            size = len(blob)
+    except Exception:
+        size = 0
+    return {
+        "summary": report_summary,
+        "meta": report_meta,
+        "report_size_bytes": size,
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -76,10 +124,20 @@ def main() -> int:
         default="eval_report.json",
         help="Path for output report JSON.",
     )
+    parser.add_argument(
+        "--skip-report-upload",
+        action="store_true",
+        help="Skip uploading eval_report.json attachment to LangSmith.",
+    )
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parent
     dataset_path = _resolve_input_path(root, args.dataset)
+
+    tracing_on = os.getenv("LANGSMITH_TRACING", "").strip().lower() in {"1", "true", "yes"}
+    project = os.getenv("LANGSMITH_PROJECT", "").strip() or "(default)"
+    if tracing_on:
+        print(f"LangSmith tracing enabled. Project: {project}")
 
     items = _load_dataset(dataset_path)
     report_rows: list[dict[str, Any]] = []
@@ -99,11 +157,7 @@ def main() -> int:
             )
             continue
 
-        checks: list[dict[str, Any]] = []
-        checks.extend(evaluate_rules(dossier))
-        checks.extend(evaluate_plausibility(dossier))
-        checks.extend(evaluate_hallucination(dossier))
-        checks.extend(evaluate_contact_quality(dossier))
+        checks = _evaluate_record(company, dossier)
 
         all_checks.extend(checks)
         report_rows.append(
@@ -124,6 +178,23 @@ def main() -> int:
     out_path = _resolve_input_path(root, args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(report, indent=2, ensure_ascii=True), encoding="utf-8")
+
+    if tracing_on and not args.skip_report_upload:
+        try:
+            if Attachment is None:
+                raise RuntimeError("LangSmith Attachment type unavailable")
+            _log_eval_report(
+                report_meta={
+                    "dataset_path": str(dataset_path),
+                    "report_path": str(out_path),
+                    "project": project,
+                },
+                report_summary=summary,
+                eval_report_json=Attachment("application/json", out_path.read_bytes()),
+            )
+            print("LangSmith eval report trace logged with attachment.")
+        except Exception as exc:
+            print(f"LangSmith eval report upload skipped: {exc}")
 
     print(f"Evaluated samples: {summary['samples']}")
     print(f"Total checks: {summary['total_checks']}")

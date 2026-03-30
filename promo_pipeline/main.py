@@ -436,7 +436,7 @@ async def _run_batch_legacy(csv_path: str, output_dir: str = "output",
 
 
 async def run_batch(csv_path: str, output_dir: str = "output",
-                    max_concurrent: int = 3):
+                    max_concurrent: int = 3, push_notion: bool = False):
     """Process a CSV file and export JSON, companies.csv and contacts.csv."""
     Path(output_dir).mkdir(exist_ok=True)
     sem = asyncio.Semaphore(max_concurrent)
@@ -491,18 +491,33 @@ async def run_batch(csv_path: str, output_dir: str = "output",
     log.info("Wrote companies CSV: %s", companies_csv)
     log.info("Wrote contacts CSV: %s", contacts_csv)
 
+    if push_notion:
+        try:
+            from tools.notion import push_companies, push_contacts
+            n_companies = push_companies(companies_rows)
+            n_contacts = push_contacts(contacts_rows)
+            log.info("Pushed to Notion: %d companies, %d contacts", n_companies, n_contacts)
+        except Exception as e:
+            log.error("Notion push failed: %s", e)
+
 
 async def _run_cli() -> None:
     try:
-        if len(sys.argv) >= 3 and sys.argv[1] == "--batch":
-            await run_batch(sys.argv[2])
-        elif len(sys.argv) >= 2:
-            dossier = await run_single(sys.argv[1], source="cli")
+        args = sys.argv[1:]
+        notion_flag = "--notion" in args
+        if notion_flag:
+            args.remove("--notion")
+
+        if len(args) >= 2 and args[0] == "--batch":
+            await run_batch(args[1], push_notion=notion_flag)
+        elif len(args) >= 1:
+            dossier = await run_single(args[0], source="cli")
             print(json.dumps(dossier, indent=2))
         else:
             print("Usage:")
             print("  python main.py 'Company Name'")
             print("  python main.py --batch prospects.csv")
+            print("  python main.py --batch prospects.csv --notion")
     finally:
         await close_llm_clients()
 
